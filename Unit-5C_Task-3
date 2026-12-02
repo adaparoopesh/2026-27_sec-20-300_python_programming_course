@@ -1,0 +1,7 @@
+from mypackage import addition, subtraction
+
+a = 20
+b = 10
+
+print("Addition:", addition.add(a, b))
+print("Subtraction:", subtraction.subtract(a, b))
