@@ -1,0 +1,18 @@
+class Student:
+    def __init__(self, name, age, marks):
+        self.name = name          
+        self._age = age           
+        self.__marks = marks      
+
+    def display(self):
+        print("Student Name:", self.name)
+        print("Student Age:", self._age)
+        print("Student Marks:", self.__marks)
+
+
+s1 = Student("Roopesh", 20, 90)
+
+print("Name:", s1.name)
+print("Age:", s1._age)
+
+s1.display()
